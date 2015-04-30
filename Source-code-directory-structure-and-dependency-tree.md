@@ -1,4 +1,3 @@
-# Source code directory structure and dependency tree
 This page describes both the directory structure and code dependencies of Atomik's code. First comes a description of each folder and then a dependency tree in which each indentation level represents a dependency from the above folder.
 
 ## Directory structure
